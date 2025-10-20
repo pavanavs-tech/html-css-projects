@@ -1,0 +1,60 @@
+body{
+  font-family: Roboto;
+}
+.container{
+  width: 250px;
+  display: inline-block;
+  margin-right: 20px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+
+}
+
+.main-image{
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+}
+.name{
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 5px;
+  margin-top: 10px;
+  margin-left: 12px;
+}
+.icon{
+  display: inline-block;
+  
+}
+.info{
+  display: inline-block;
+  vertical-align: top; 
+  margin-left: 10px;
+}
+.icon-image{
+  margin-left: 12px;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50px;
+}
+.mutual-friends{
+  font-size: 20px;
+  color: gray;
+  margin-top: 5px;
+}
+
+.add-friend-button{
+  margin-left: 12px;
+  width: 120px;
+  height: 40px;
+  color: white;
+  background-color: rgb(57,117,234);
+  border-radius: 5px;
+  border-style: none;
+  font-size: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-bottom: 15px;
+}
